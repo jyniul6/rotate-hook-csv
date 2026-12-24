@@ -1,0 +1,1 @@
+Reads logrotate dry-run or git hook config lines piped from the clipboard, sorts them, and emits line-buffered CSV rows.
